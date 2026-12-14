@@ -89,12 +89,14 @@ print("Area of Circle:", area_of_circle)
 
 #Use the built-in input function to get first name, last name, country and age from a user and store the value to their corresponding variable names
 
-first_name = input("Isah:")
-last_name = input("Suleiman:")
-country = input("Nigeria:")
-age = int(input("30:"))
+first_name = input("your first_name:")
+last_name = input("your last_name:")
+country = input("your country:")
+age = int(input("your age:"))
 print(first_name, last_name, country, age)
 
 #Run help('keywords') in Python shell or in your file to check for the Python reserved words or keywords
 
 help('keywords')
+print("hello, ")
+print("there!")
