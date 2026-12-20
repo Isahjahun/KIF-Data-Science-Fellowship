@@ -92,11 +92,9 @@ print("Area of Circle:", area_of_circle)
 first_name = input("your first_name:")
 last_name = input("your last_name:")
 country = input("your country:")
-age = int(input("your age:"))
+age = int(input("your agei:"))
 print(first_name, last_name, country, age)
 
 #Run help('keywords') in Python shell or in your file to check for the Python reserved words or keywords
 
 help('keywords')
-print("hello, ")
-print("there!")
